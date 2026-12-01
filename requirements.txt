@@ -1,0 +1,8 @@
+# Génesis de Archivo — dependencias
+Pillow>=10.0
+
+# Módulo de audio/video (externo, NO es paquete pip):
+#   ffmpeg / ffprobe  -> https://ffmpeg.org/
+#   En Debian/Ubuntu: sudo apt install ffmpeg
+#   En macOS:         brew install ffmpeg
+#   En Windows:       descargar build estático y agregar al PATH

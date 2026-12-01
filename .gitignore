@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Salidas de análisis: NUNCA subir reportes de archivos reales al repo
+*_genesis_reporte.json
+
+# Basura de SO / editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
