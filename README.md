@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" width="180" alt="Logo de Génesis de Archivo">
+</p>
+
 # Génesis de Archivo + Protocolo ADVA
 
 > Reconstrucción de la *biografía completa* de un archivo digital,
